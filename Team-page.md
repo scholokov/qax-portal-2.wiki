@@ -1,0 +1,32 @@
+Here is our team: 
+
+Product owner:
+
+[PO_Denis Scholokov](https://github.com/scholokov)
+
+[PO_Roman Chornyi](https://github.com/RChornyi)
+
+Project manager: 
+
+[PM_Alexander Samukha](https://github.com/alexandersamukha)
+
+[PM_Alex Batalov](https://github.com/ABatalov)
+
+[PM_Andrey Butkov](https://github.com/ButKoff)
+
+Development: 
+
+[Dev_Georgii](https://github.com/GeorgiiZ90) 
+
+Quality assurance: 
+
+[QA_Katerina Nimenko](https://github.com/KaterinaNimenko35)
+
+[QA_Dmitrii Nasonov](https://github.com/DmitriiNasonov) 
+
+[QA_Olha Batalova](https://github.com/BatalovaOlha) 
+
+
+
+
+
