@@ -1,4 +1,4 @@
-Here is our team: 
+**Here is our team: **
 
 Product owners:
 
