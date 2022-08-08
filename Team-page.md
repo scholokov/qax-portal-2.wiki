@@ -1,12 +1,12 @@
 Here is our team: 
 
-Product owner:
+Product owners:
 
 [PO_Denis Scholokov](https://github.com/scholokov)
 
 [PO_Roman Chornyi](https://github.com/RChornyi)
 
-Project manager: 
+Project managers: 
 
 [PM_Alexander Samukha](https://github.com/alexandersamukha)
 
