@@ -26,7 +26,7 @@ Quality assurance:
 
 [QA_Olha Batalova](https://github.com/BatalovaOlha) 
 
-
+[QA_Yulya Baday](https://github.com/YulyaBaday) 
 
 
 
