@@ -20,4 +20,5 @@
 | Pavel Karnasenko https://www.linkedin.com/in/pavel-karnasenko-a66632207/?originalSubdomain=ua | Працював 4 рокі на посаді “Інженер - конструктор” Навчався у нас протягом 1,5 місяців на курсі: QA Практика Зараз працює на позиції QA Engineer в компанії PixelTeh |
 | Natali Sorokina https://www.linkedin.com/in/natalya-sorokina-a74a7b1a9/ | Працювала 22 рокі на посаді “Керуючий банківським відділенням” Навчалася у нас протягом 5 місяців на курсі: QA Практика Зараз працює на позиції Junior QA в компанії FireKass |
 | Max Lapaichuk https://www.linkedin.com/in/lapaichukmax/?trk=public_profile_browsemap_profile-result-card_result-card_full-click&originalSubdomain=ua |  Працював 4 рокі на посаді “Офіціант - адміністратор” Навчався у нас протягом 3 місяців на курсі: QA Практика Зараз працює на позиції Manual QA в компанії Leeloo| 
+| **Дивитися усіх** - _розгортає повний список_ | **Відгуки** - _переходе у відгіки_ |
 <!-- |                                              |      |      |     | -->
