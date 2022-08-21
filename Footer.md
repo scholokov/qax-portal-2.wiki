@@ -1,9 +1,18 @@
-**Динамічні ефекти** 
+**Dinamic area** 
 
 | Element                     |    Trigger  | Action | 
 |-----------------------------|-------------|--------|
 |Icon “Telegram” | Mouse Left-Click  | go to [Telegram ](https://t.me/R_Chornyi)|
 | Icon “Facebook” | Mouse Left-Click | go to [Facebook ](https://www.facebook.com/qax.camp/) |
 | Icon “Instagram” | Mouse Left-Click | go to _page under development_ | 
+| Phone number	+38(093) 364 70 38 | Mouse Left-Click | go to "choose application in desctop", "call" (mobile version) |
+| Email  info@qax-camp.com.ua | Mouse Left-Click | go to email service application |
+| Logo QAX | Mouse Left-Click | go to [QAX outsource ](https://qax.com.ua/) |
+
+
+**Static area** 
+| Element                     | Description | 
+|-----------------------------|-------------| 
+| Years on footer | Must begin from 2020, second date is a current year | 
 
 
