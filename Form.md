@@ -1,4 +1,4 @@
-# Конструкція
+## Конструкція
 
 ## Назва форми 
 
@@ -50,4 +50,14 @@ XX-XX-XX - Abonent code
 
 | Field  | Type | Lables | Allowed Characters | Number of Characters | Error message_Criteria | Error message_TEXT (Future sprints) |
 |--------|------|------|------|------|------|------|    
-|Ім'я|String|Ім’я*|uppercase and lowercase English, Ukrainian & Russian letters; digits 0 to 9; special characters '`- space|≤ 50|пустое поле|Це поле є обов'язковим|   
+|Ім'я|String|Ім’я*|uppercase and lowercase English, Ukrainian & Russian letters; digits 0 to 9; special characters '`- space|≤ 50|пустое поле|Це поле є обов'язковим|  
+| | | | | | Unallowed caracters |Любиш вводити заборонені знаки? Аяяй | 
+| Мобільний номер | Integer | +38 (0ХХ) ХХХ-ХХ-ХХ* | digits 0 to 9; | 9 (0 of country code is not counted) | пустое поле | Щось не так :( | 
+| | | | | | присутні символи, відмінні від цифр | |
+| | | | | | менше 12 цифр (Для України) | | 
+| | | | | | Two subsequent zeros at the border between Country Code and Operator Code ![Phone](https://github.com/scholokov/qax-portal-2/blob/main/drive/image-20210501-072938.png?raw=true)| | 
+|Email | String | Email | uppercase and lowercase English letters A to Z and a to z; digits 0 to 9; special characters .+-_()@ |≤ 50 | input value is not corresponding to the comparing example|Невірний формат email адреси. Правильний формат: username@gmail.com |
+
+
+
+
