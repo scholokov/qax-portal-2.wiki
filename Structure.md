@@ -1,3 +1,6 @@
+![image](https://user-images.githubusercontent.com/22824947/185923112-e97c49ee-804f-4a8d-a1d5-9612ec5519dc.png)
+
+
 # Home 
 - Доступно всем
 - Доступен из главного меню: да
