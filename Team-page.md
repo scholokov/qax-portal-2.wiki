@@ -6,6 +6,8 @@ Product owners:
 
 [PO_Roman Chornyi](https://github.com/RChornyi)
 
+PO Svitlana Prytulenko 
+
 Project managers: 
 
 [PM_Alexander Samukha](https://github.com/alexandersamukha)
