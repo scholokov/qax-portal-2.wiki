@@ -30,5 +30,8 @@ Quality assurance:
 
 [QA_Yulya Baday](https://github.com/YulyaBaday) 
 
+Ui/UX design: 
+
+[UI/UX_AlonaSarapina](https://github.com/AlonaSarapina) 
 
 
