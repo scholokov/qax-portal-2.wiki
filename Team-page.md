@@ -6,7 +6,7 @@ Product owners:
 
 [PO_Roman Chornyi](https://github.com/RChornyi)
 
-PO Svitlana Prytulenko 
+PO_Svitlana Prytulenko 
 
 Project managers: 
 
@@ -32,7 +32,7 @@ Quality assurance:
 
 [QA_Yulya Baday](https://github.com/YulyaBaday) 
 
-Olesia Bezukh 
+QA_Olesia Bezukh 
 
 Ui/UX design: 
 
