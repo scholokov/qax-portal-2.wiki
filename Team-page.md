@@ -32,7 +32,9 @@ Quality assurance:
 
 [QA_Yulya Baday](https://github.com/YulyaBaday) 
 
-QA_Olesia Bezukh 
+[QA_Dmitriy Levkovskiy](https://github.com/dmitryylev)
+
+[QA_Lesia Bezukh](https://github.com/LesiaBezukh)
 
 Ui/UX design: 
 
