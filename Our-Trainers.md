@@ -105,4 +105,17 @@ https://www.linkedin.com/in/olga-lavrinenko/
 * 2022-2022 - Персональний ментор
 * 2020-2021 - Trainer в ActPro
 
+![fb5ab6a2-8c44-4665-a510-3ffdf693ffa0](https://user-images.githubusercontent.com/72439798/191343094-e4102649-7271-4011-be83-bb0f4af90065.png)
+### Maksym Plaksa, Trainer
+https://www.linkedin.com/in/maksplaksa/
 
+### Досвід роботи 10 років:
+
+* 2022 – зараз – QA Engineer в King David
+* 2020 - 2022 - Project manager в ModXart
+* 2020 - 2022 - QA Engineer в ModXart
+* 2014 - 2018 - Assistant Manager в Montazhka
+* 2012 - 2014 - Web developer, PHP
+
+### Досвід викладацької діяльності:
+* 2022 – зараз – Trainer в QAX Camp
