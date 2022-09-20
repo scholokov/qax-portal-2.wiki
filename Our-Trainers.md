@@ -54,3 +54,19 @@ https://www.linkedin.com/in/yuliya-rudchenko-94317a152
 
 ### Досвід викладацької діяльності: 
 * 2021 - зараз – Trainer в QAX Camp
+
+![2869bf11-56b6-4d93-bed1-d1eaae171fcb](https://user-images.githubusercontent.com/72439798/191342000-056833fc-a56d-43b6-9856-6f27910fb590.png)
+Olga Kompanets, Trainer
+https://www.linkedin.com/in/olga-kompanets/
+
+### Досвід роботи 6 років:
+* 2021 - зараз - Senior Technical Recruiter в UPC
+* 2020 - 2021 - Team Lead of Technical Recruitment в Squro
+* 2019 - 2019 - Recruitment Consultant в Ciklum
+* 2018 - 2019 - Team Lead of Recruitment Department в Ignite LLC
+* 2016 - 2018 - Head of HR в [Zakaz.ua](http://zakaz.ua/)
+* 2015 - 2016 - Business and HR administrator в GVMachines Inc.
+
+
+### Досвід викладацької діяльності:
+* 2021 - зараз - Trainer в QAX Camp
