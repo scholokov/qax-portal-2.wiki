@@ -87,3 +87,22 @@ https://www.linkedin.com/in/dariyakazarinova/
 
 ### Досвід викладацької діяльності:
 * 2021 - зараз - Trainer в QAX Camp
+
+![ce5cbe9a-ce46-4d3d-83ad-51f8f3d8a4ba](https://user-images.githubusercontent.com/72439798/191342680-ee481083-e5cd-4475-838f-3b948588136d.jpg)
+### Olha Lavrynenko, Trainer
+https://www.linkedin.com/in/olga-lavrinenko/ 
+
+### Досвід роботи 6 років:
+* 2021 - зараз - Automation QA Engineer в AutoDoc 
+* 2021-2021 - General QA Engineer в Rozetka
+* 2020 - 2021 - Automation QA Engineer в AutoDoc 
+* 2018 - 2020 - Manual QA Engineer в AutoDoc
+* 2017-2018 - Manual QA Engineer в CryptoAce
+* 2016 -  2017 - Manual QA Engineer в Freelance
+
+### Досвід викладацької діяльності:
+* 2022 - зараз - Trainer в QAX Camp
+* 2022-2022 - Персональний ментор
+* 2020-2021 - Trainer в ActPro
+
+
