@@ -119,3 +119,24 @@ https://www.linkedin.com/in/maksplaksa/
 
 ### Досвід викладацької діяльності:
 * 2022 – зараз – Trainer в QAX Camp
+
+![4a8f9a0b-2d77-47b1-b0c4-71ccaaba54f2](https://user-images.githubusercontent.com/72439798/191343436-308b1661-7afc-4997-8df0-ee506b4fff12.jpg)
+### Kateryna Koteleva, English trainer
+https://www.linkedin.com/in/kateryna-koteleva-11391b1ab/?midToken=AQHlPupaJBU3Vg&midSig=2QVB2aMzJ2Yag1&trk=eml-email_job_alert_digest_01-header-48-profile&trkEmail=eml-email_job_alert_digest_01-header-48-profile-null-dm8usf~l4dxrpdy~n7-null-neptune%2Fprofile~vanity.view](https://www.linkedin.com/in/kateryna-koteleva-11391b1ab/?midToken=AQHlPupaJBU3Vg&midSig=2QVB2aMzJ2Yag1&trk=eml-email_job_alert_digest_01-header-48-profile&trkEmail=eml-email_job_alert_digest_01-header-48-profile-null-dm8usf%7El4dxrpdy%7En7-null-neptune%2Fprofile%7Evanity%2Eview 
+
+### Кваліфікація:
+* 2021 - Cambridge Certificate of Proficiency in English (Level C2)
+* 2013 - Doctor of Philosophy in Linguistics (the English language)
+* 2006 - Master’s Degree in Teaching English 
+
+### Досвід викладацької діяльності 16 років:
+* 2022 - зараз - English Teacher в QAX Camp
+* 2022 - зараз - English Teacher в SLVC ‘English 4 Refugees’
+* 2021 - зараз - English Teacher, ICAO Rater в Flight School ‘Chas Aero’
+* 2021 - зараз - English Teacher в Cargo Air Charter ‘Avem Aero’
+* 2014 - зараз - English Teacher в UkSATSE (Ukrainian State Air Traffic Service Enterprise)
+* 2014 - 2022 - English Teacher, ICAO Rater в Flight School ‘Condor’
+* 2014 - 2104 - English Teacher в National Aviation University
+* 2013 - 2014 - Deputy Director, English Teacher в Dniproavia Airlines Training Center
+* 2009 - 2013 - English Teacher в Dniproavia Airlines Training Center
+* 2006 - 2008 - English Teacher в State Flight Academy of Ukraine
