@@ -56,7 +56,7 @@ https://www.linkedin.com/in/yuliya-rudchenko-94317a152
 * 2021 - зараз – Trainer в QAX Camp
 
 ![2869bf11-56b6-4d93-bed1-d1eaae171fcb](https://user-images.githubusercontent.com/72439798/191342000-056833fc-a56d-43b6-9856-6f27910fb590.png)
-Olga Kompanets, Trainer
+### Olga Kompanets, Trainer
 https://www.linkedin.com/in/olga-kompanets/
 
 ### Досвід роботи 6 років:
@@ -67,6 +67,23 @@ https://www.linkedin.com/in/olga-kompanets/
 * 2016 - 2018 - Head of HR в [Zakaz.ua](http://zakaz.ua/)
 * 2015 - 2016 - Business and HR administrator в GVMachines Inc.
 
+
+### Досвід викладацької діяльності:
+* 2021 - зараз - Trainer в QAX Camp
+
+![caf15f93-c910-4212-9bec-4adce3258fab](https://user-images.githubusercontent.com/72439798/191342356-7162d14b-65e8-4740-a267-95a1e838c9b8.png)
+### Daria Kazarinova, Trainer
+https://www.linkedin.com/in/dariyakazarinova/
+
+### Досвід роботи 10 років:
+* 2021 - зараз - Recruitment Team Lead в Tango Me
+* 2021 - 2021 - Team Lead of Product & Marketing Recruitment team в Squro
+* 2020 - 2021 - Talent Acquisition Team Lead Art Division в Room 8 Studio
+* 2017 - 2020 - Senior IT Recruiter та Talent Acquisition Team Lead в 8allocate
+* 2016 - 2017 - Senior IT Recruiter в Playtini
+* 2015 - 2016 - Recruitment Specialist в Kyivstar
+* 2014 - 2014 - HR Manager в OMD Ukraine
+* 2010 - 2014 - Research Analyst та Recruitment Officer в Ward Howell International
 
 ### Досвід викладацької діяльності:
 * 2021 - зараз - Trainer в QAX Camp
