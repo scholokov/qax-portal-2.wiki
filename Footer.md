@@ -2,11 +2,13 @@
 
 | Element                     |    Trigger  | Action | 
 |-----------------------------|-------------|--------|
-|Icon “Telegram” | Mouse Left-Click  | go to [Telegram ](https://t.me/R_Chornyi)|
-| Icon “Facebook” | Mouse Left-Click | go to [Facebook ](https://www.facebook.com/qax.camp/) |
-| Icon “Instagram” | Mouse Left-Click | go to _page under development_ | 
 | Phone number	+38(093) 364 70 38 | Mouse Left-Click | go to "choose application in desctop", "call" (mobile version) |
+| Icon “Telegram” | Mouse Left-Click  | go to [Telegram ](https://t.me/R_Chornyi)|
 | Email  info@qax-camp.com.ua | Mouse Left-Click | go to email service application |
+| Offer Agreement | Mouse Left-Click | go to page with Agreement |
+|Icon LinkedIn| Mouse Left-Click |go to [LinkedIn](https://www.linkedin.com/company/qax-camp/)|
+| Icon “Facebook” | Mouse Left-Click | go to [Facebook](https://www.facebook.com/qax.camp/) |
+| Icon “Instagram” | Mouse Left-Click | go to _page under development_ | 
 | Logo QAX | Mouse Left-Click | go to [QAX outsource ](https://qax.com.ua/) |
 
 
