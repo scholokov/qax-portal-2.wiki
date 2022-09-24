@@ -143,6 +143,7 @@ https://www.linkedin.com/in/kateryna-koteleva-11391b1ab/?midToken=AQHlPupaJBU3Vg
 
 ![IMG_20201115_190315_582](https://user-images.githubusercontent.com/72439798/192117706-d2f81b53-bc93-4e89-b298-e760ef600fac.jpg)
 Dmytro Markulych, Trainer 
+
 https://www.linkedin.com/in/dmytro-m-585384200/
 
 Досвід роботи 4 років:
