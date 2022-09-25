@@ -6,6 +6,7 @@
 | Our trainers/Наші Тренери | Mouse Left-Click | go to Our trainer page |
 | Materials/ Матеріали | Mouse Left-Click |go to Materials page|
 | Projects/ Проєкти | Mouse Left-Click | go to  Projects page |
-| Registration/Записатися | Mouse Left-Click | go to Form |
+| login/logout| Mouse Left-Click | go to login/logout form | 
+| Registration/Записатися | Mouse Left-Click | go to Registration Form |
 
-*- Elements arranged from left to right: Logo QAX, Courses/Курси, About us/Про нас, Our trainers/Наші Тренери, Materials/ Матеріали, Projects/ Проєкти, Registration/Записатися. 
+*- Elements arranged from left to right: Logo QAX, Courses/Курси, About us/Про нас, Our trainers/Наші Тренери, Materials/ Матеріали, Projects/ Проєкти, login/logout, Registration/Записатися. 
