@@ -9,4 +9,4 @@
 | login/logout| Mouse Left-Click | go to login/logout Form | 
 | Write To Us/Записатися | Mouse Left-Click | go to Write To Us Form |
 
-*- Elements arranged from left to right: Logo QAX, Courses/Курси, About us/Про нас, Our trainers/Наші Тренери, Materials/ Матеріали, Projects/ Проєкти, login/logout, Registration/Записатися. 
+*- Elements arranged from left to right: Logo QAX, Courses/Курси, About us/Про нас, Our trainers/Наші Тренери, Materials/ Матеріали, Projects/ Проєкти, login/logout, Write To Us/Записатися. 
