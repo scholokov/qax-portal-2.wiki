@@ -8,7 +8,7 @@
 | Offer Agreement | Mouse Left-Click | go to page with Agreement |
 | Icon LinkedIn| Mouse Left-Click |go to [LinkedIn](https://www.linkedin.com/company/qax-camp/)|
 | Icon “Facebook” | Mouse Left-Click | go to [Facebook](https://www.facebook.com/qax.camp/) |
-| Icon “Instagram” | Mouse Left-Click | go to _page under development_ | 
+| Icon “Instagram” | Mouse Left-Click | go to [_page under development_](https://www.instagram.com/qax_camp/?igshid=YmMyMTA2M2Y%3D) | 
 | Logo QAX | Mouse Left-Click | go to [QAX outsource ](https://qax.com.ua/) |
 
 *- Elements arranged from left to right: Phone number, Telegram, Email, Offer Agreement, LinkedIn, Facebook, Instagram, Logo QAX.    
