@@ -36,7 +36,7 @@ Menu:
 |QA Engineer | [English for QA](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#english-for-qa)| YES |
 |Project Manager|[Практика](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#pm-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0)| YES| 
 |Business Analyst|[Практика](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#ba-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0)| ON HOLD | 
-|IT Recruiter|Практика | ON HOLD |  
+|IT Recruiter|[Практика](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#recruitment-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0)| ON HOLD |  
 |HR| Практика | ON HOLD |
 
 ## Кожне направлення містить три пропозиції: 
