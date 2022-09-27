@@ -1,3 +1,7 @@
 1. Filter to search all your comments: commenter:username  
 
 2. Done: :white_check_mark: 
+
+3. Canceled: :negative_squared_cross_mark: 
+
+4. Still nor resolved: :black_square_button: 
