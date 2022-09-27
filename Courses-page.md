@@ -14,11 +14,15 @@
 ## Our courses
 | Direction                    | Course        |  Status |
 |------------------------------|-------------------| -------------------|   
-|QA Engineer | Практика | YES | 
-|QA Engineer | Теорія | ON HOLD | 
-|Project Manager|Практика | YES | 
-|Business Analyst|Практика | YES | 
-|IT Recruiter|Практика | YES |  
+|QA Engineer | Базовий курс QA | YES | 
+|QA Engineer | Практика | YES |
+|QA Engineer | API| YES |
+|QA Engineer | Основи SQL| YES |
+|QA Engineer | English for QA | YES |
+|Project Manager|Практика | YES| 
+|Business Analyst|Практика | ON HOLD | 
+|IT Recruiter|Практика | ON HOLD |  
+|HR| Практика | ON HOLD |
 
 ## Кожне направлення містить три пропозиції: 
  * Офер під ключ 
