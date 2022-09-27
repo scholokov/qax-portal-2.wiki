@@ -35,7 +35,7 @@ Menu:
 |QA Engineer | [Основи SQL](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B8-sql)| YES |
 |QA Engineer | [English for QA](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#english-for-qa)| YES |
 |Project Manager|[Практика](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#pm-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0)| YES| 
-|Business Analyst|Практика | ON HOLD | 
+|Business Analyst|[Практика](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#ba-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0)| ON HOLD | 
 |IT Recruiter|Практика | ON HOLD |  
 |HR| Практика | ON HOLD |
 
@@ -736,7 +736,7 @@ Menu:
 Поринути в розробку програмного забезпечення, побачити як "це все" працює зсередини. Застосувати теоретичні знання та отримати практичні навички в створенні продуктової документації, необхідні для професійного росту та отримання оферу. 
 
 ### Мінімальні вимоги:
-Базові знання з бізнес-аналізу.
+* Базові знання з бізнес-аналізу.
 
 ### З чого складається курс:
 * Продуктові зустрічі:
