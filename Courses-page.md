@@ -29,7 +29,7 @@ Menu:
 ## Our courses
 | Direction                    | Course        |  Status |
 |------------------------------|-------------------| -------------------|   
-|QA Engineer | [Базовий курс] (QAhttps://github.com/scholokov/qax-portal-2/wiki/Courses-page#%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BA%D1%83%D1%80%D1%81-qa) | YES | 
+|QA Engineer | [Базовий курс](QAhttps://github.com/scholokov/qax-portal-2/wiki/Courses-page#%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D0%B9-%D0%BA%D1%83%D1%80%D1%81-qa) | YES | 
 |QA Engineer | [Практика](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#qa-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0)| YES |
 |QA Engineer | API| YES |
 |QA Engineer | Основи SQL| YES |
