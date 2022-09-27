@@ -1,4 +1,8 @@
+Menu: 
+
 [Конструкція](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D1%96%D1%8F)
+
+[Our courses](https://github.com/scholokov/qax-portal-2/wiki/Courses-page#%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D1%96%D1%8F) 
 
 ## Конструкція
 
