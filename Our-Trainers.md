@@ -37,7 +37,7 @@ https://www.linkedin.com/in/andrey-samoilenko-59667a157/
 * 2021 - зараз – Tech Recruiter в Squro
 * 2018 - зараз – Tech Recruiter в QAX
 * 2019 - 2021 – Tech Recruiter в D2
-* 2017 - 2018 – Tech Recruiter в Ajax Systemsс
+* 2017 - 2018 – Tech Recruiter в Ajax Systems 
 ### Досвід викладацької діяльності:
 * 2020 - зараз – Trainer в QAX Camp
 * 2018 - 2020 – Trainer в QALight |
