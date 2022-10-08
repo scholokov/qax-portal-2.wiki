@@ -21,14 +21,14 @@
 
 ![QAX](https://user-images.githubusercontent.com/72439798/193913279-55294ccf-7a26-41e6-8ae1-8edafbddde52.png)
 
-![image](https://user-images.githubusercontent.com/72439798/194728219-139b89c4-f9bc-4ef4-b8cb-e8af709834b2.png)
-
 
 ## Додатковий фукціонал: 
 
 ### Знизу 
 
 Поцікавитися  Пошук     
+
+![image](https://user-images.githubusercontent.com/72439798/194728219-139b89c4-f9bc-4ef4-b8cb-e8af709834b2.png)
 
 ### Зверху 
 
