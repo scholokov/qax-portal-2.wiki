@@ -4,7 +4,6 @@
 | Element                     |    Trigger  | Action | 
 |-----------------------------|-------------|--------|
 | Logo | Mouse Left-Click | Go to Home page |
-| Головна | Mouse Left-Click | Go to Home page | 
 | Програми | Mouse Left-Click | Go to Програми |  
 | Теми | Mouse Left-Click | Go to Теми |   
 | Проєкти | Mouse Left-Click | Go to Проєкти| 
