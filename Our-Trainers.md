@@ -40,7 +40,28 @@ https://www.linkedin.com/in/andrey-samoilenko-59667a157/
 * 2017 - 2018 – Tech Recruiter в Ajax Systems 
 ### Досвід викладацької діяльності:
 * 2020 - зараз – Trainer в QAX Camp
-* 2018 - 2020 – Trainer в QALight |
+* 2018 - 2020 – Trainer в QALight |  
+
+![d34c8fc2-1562-4f44-b77b-8f1d88437bb5](https://user-images.githubusercontent.com/72439798/197411572-9afe6ee3-20e8-4338-a58a-867cfea9aa98.jpg)
+### Alesya Lomenko, Trainer
+
+https://www.linkedin.com/in/alesya-lomenko/
+
+### Досвід роботи 10 років:
+
+* 2021-зараз - Project Manager в FFW Agency
+
+* 2017–2021–Project Manager/Project Team Lead в AMERIA
+
+* 2014 - 2017 – QA Engineer / QA Lead в AMERIA
+
+* 2013 - 2014 – QC Engineer в Wolters Kluwer/Aspen Publishers
+
+* 2012 - 2013 – Software Testing Specialist в LIGA:ZAKON
+
+### Досвід викладацької діяльності:
+
+* 2021 - зараз – Trainer в QAX Camp
 
 ![e2d1102a-e849-4c20-a91a-4694dff3ab6b](https://user-images.githubusercontent.com/72439798/191341576-e8ec21d5-67ea-4460-8a63-77ce022ab0ec.jpg)
 ### Yuliya Rudchenko, Trainer
