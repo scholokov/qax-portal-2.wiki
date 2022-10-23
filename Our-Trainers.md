@@ -117,14 +117,14 @@ https://www.linkedin.com/in/elenavolokhonskaya/
 
 ### Досвід роботи 8 років:
 
-2021 - зараз - Manual QA Engineer в Luxoft 
-2020 - 2021 - Manual QA Engineer в Zira1
-2016 - 2019 - Recruitment Specialist в GlobalLogic
-2015 - 2016 - Recruitment Specialist в [Wargaming.net](http://wargaming.net/)
+* 2021 - зараз - Manual QA Engineer в Luxoft 
+* 2020 - 2021 - Manual QA Engineer в Zira1
+* 2016 - 2019 - Recruitment Specialist в GlobalLogic
+* 2015 - 2016 - Recruitment Specialist в [Wargaming.net](http://wargaming.net/)
 
 ### Досвід викладацької діяльності:
 
-2022 - зараз - Trainer в QAX Camp
+* 2022 - зараз - Trainer в QAX Camp
 
 ![ce5cbe9a-ce46-4d3d-83ad-51f8f3d8a4ba](https://user-images.githubusercontent.com/72439798/191342680-ee481083-e5cd-4475-838f-3b948588136d.jpg)
 ### Olha Lavrynenko, Trainer
