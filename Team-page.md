@@ -36,7 +36,9 @@ Quality assurance:
 
 [QA_Lesia Bezukh](https://github.com/LesiaBezukh) 
 
-[QA_Nadiy Godovanets](https://github.com/Nadiyk) 
+[QA_Nadiy Godovanets](https://github.com/Nadiyk)
+ 
+[QA_Serhii-Ishchuk](https://github.com/Serhii-Ishchuk)
 
 Ui/UX design: 
 
