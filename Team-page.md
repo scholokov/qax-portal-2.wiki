@@ -42,6 +42,8 @@ Quality assurance:
 
 [QA_Rostislav Kleimenov](https://github.com/RostKleimenov)
 
+[QA_Denys Khyzhniak](https://github.com/Xalep4ik)
+
 Ui/UX design: 
 
 [UI/UX_AlonaSarapina](https://github.com/AlonaSarapina) 
