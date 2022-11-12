@@ -38,7 +38,9 @@ Quality assurance:
 
 [QA_Nadiy Godovanets](https://github.com/Nadiyk)
  
-[QA_Serhii-Ishchuk](https://github.com/Serhii-Ishchuk)
+[QA_Serhii Ishchuk](https://github.com/Serhii-Ishchuk)
+
+[QA_Rostislav Kleimenov](https://github.com/RostKleimenov)
 
 Ui/UX design: 
 
