@@ -20,8 +20,6 @@ Development:
 
 [PO_Denis Scholokov](https://github.com/scholokov)
 
-[Dev_Georgii](https://github.com/GeorgiiZ90) 
-
 Quality assurance: 
 
 [QA_Katerina Nimenko](https://github.com/KaterinaNimenko35)
