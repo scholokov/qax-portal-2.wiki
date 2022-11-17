@@ -19,7 +19,6 @@ All blocks of Home page
 
 <details>
 <summary>404 [Page]</summary>
-![image](https://user-images.githubusercontent.com/22824947/202405879-4d71a995-a07b-4e68-ba25-22da44fe5bfd.png)</details>
 
 <details>
 <summary>About US [Page]</summary>
