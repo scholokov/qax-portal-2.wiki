@@ -19,6 +19,7 @@ All blocks of Home page
 
 <details>
 <summary>404 [Page]</summary>
+</details>
 
 <details>
 <summary>About US [Page]</summary>
