@@ -1,5 +1,9 @@
 Воркфлоу, за яким ми працюємо [Опис](https://github.com/scholokov/qax-portal-2/wiki/WorkFlow)
 
+Загальна структура сайту [Опис](https://github.com/scholokov/qax-portal-2/wiki/Structure)
+
+Ролева система [Опис](https://github.com/scholokov/qax-portal-2/wiki/%D0%A0%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
+
 | | Опис | Дизайн | Сторінка |
 | --- | --- | --- | --- |
 | Home | [Опис](https://github.com/scholokov/qax-portal-2/wiki/Home-%5Bpage%5D) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=408%3A22&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Home-%5Bpage%5D)
@@ -24,10 +28,6 @@
 | Form (Записатися на курс) | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/Form)
 | Логін/Логаут Іконка у головному меню | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Live Chat | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Chat)
-
-Структура сайту [Опис](https://github.com/scholokov/qax-portal-2/wiki/Structure)
-
-Ролева система [Опис](https://github.com/scholokov/qax-portal-2/wiki/%D0%A0%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
 
 Команда розробки [Опис](https://github.com/scholokov/qax-portal-2/wiki/Team-page)
 
