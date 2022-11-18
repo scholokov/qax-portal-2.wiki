@@ -22,3 +22,5 @@
 | Form (Записатися на курс) | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/Form)
 | Логін/Логаут Іконка у головному меню | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Live Chat | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Chat)
+
+Структура сайту [Опис](https://github.com/scholokov/qax-portal-2/wiki/Structure)
