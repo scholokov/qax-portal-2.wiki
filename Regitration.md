@@ -1,7 +1,3 @@
-<details>
-<summary> Реєстрація</summary>
-
-
 **id** | **Placeholder ** | **field type** | **filed size, symbols** | **required** | **Placeholder** | **Help Text** | **validation** | **validation message**
 :---:|:-------:|:------------:|:------------:|:-------------------:|:-------------:|:-----------:|:------------:|:-------------------
 Username       | Ім'я користувача| text  | 2-30 |+| Username     | please enter Username   | `empty` `unique username` `English only` | `Username is required`  `Username cannot be an email` `Your username contains invalid characters` `You are not allowed to use this word as your username`
@@ -15,5 +11,3 @@ Country        |Країна          |text   |-  |+|Mobile Number |`please ente
 telegram_id    |telegram_id     |text   |2-30  |+|telegram_id   |please enter telegram_id|`empty``unique telegram_id`|`telegram_id is required` 
 github_id      |github_id       |text   |2-30  |-|github_id     |please enter telegram_id|| 
 linkedin       |linkedin        |text   |2-250 |-|linkedin      |please enter linkedin   |`empty``unique linkedin`| `this link is already registered`
-
- </details>
