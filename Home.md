@@ -30,3 +30,5 @@
 Ролева система [Опис](https://github.com/scholokov/qax-portal-2/wiki/%D0%A0%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
 
 Команда розробки [Опис](https://github.com/scholokov/qax-portal-2/wiki/Team-page)
+
+Github Useful codes [Опис](https://github.com/scholokov/qax-portal-2/wiki/Useful-cods)
