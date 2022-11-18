@@ -1,6 +1,6 @@
 Сторінки:
-| | Опис | Дизайн |
-| --- | --- | --- |
+| | Опис | Дизайн | Сторінка |
+| --- | --- | --- | --- |
 | Home | [Опис](https://github.com/scholokov/qax-portal-2/wiki/Home-%5Bpage%5D) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=408%3A22&t=vM7CeMgCgBRXh6qB-0) |
 | Курси | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1412%3A425&t=vM7CeMgCgBRXh6qB-0)|
 | About US | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2090%3A286&t=vM7CeMgCgBRXh6qB-0) |
