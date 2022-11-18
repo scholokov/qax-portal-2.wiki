@@ -12,7 +12,8 @@
 
 
 
-
+<details>
+<summary> Історії успіху</summary>
 
 | LinkedIn                     |    Succes Cases   |
 |------------------------------|-------------------|
@@ -36,4 +37,4 @@
 | Max Lapaichuk https://www.linkedin.com/in/lapaichukmax/?trk=public_profile_browsemap_profile-result-card_result-card_full-click&originalSubdomain=ua |  Працював 4 рокі на посаді “Офіціант - адміністратор” Навчався у нас протягом 3 місяців на курсі: QA Практика Зараз працює на позиції Manual QA в компанії Leeloo| 
 | **Дивитися усіх** - _розгортає повний список_ | **Відгуки** - _переходе у відгіки_ |
 | **Згорнути** - згортає розгорнутий список |
-<!-- |                                              |      |      |     | -->
+</details>
