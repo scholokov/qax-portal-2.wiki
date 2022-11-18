@@ -24,4 +24,5 @@
 | Live Chat | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Chat)
 
 Структура сайту [Опис](https://github.com/scholokov/qax-portal-2/wiki/Structure)
+
 Ролева система [Опис](https://github.com/scholokov/qax-portal-2/wiki/%D0%A0%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
