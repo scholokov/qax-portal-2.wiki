@@ -17,12 +17,8 @@
 | Топік | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A12775&t=vM7CeMgCgBRXh6qB-0) |
 | Тест | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=931%3A91&t=vM7CeMgCgBRXh6qB-0) |
 | Ессе | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1212%3A66&t=vM7CeMgCgBRXh6qB-0) |
-
-| | Опис | Дизайн |
-| --- | --- | --- |
 | Main menu | [Опис]() | [Дизайн]() |
 | Header | [Опис]() | [Дизайн]() |
 | Footer | [Опис]() | [Дизайн]() |
 | Form | [Опис]() | [Дизайн]() |
-
 | Логін/Логаут Іконка у головному меню | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) |
