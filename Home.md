@@ -6,8 +6,8 @@
 
 | | Опис | Дизайн | Сторінка |
 | --- | --- | --- | --- |
-| Home | [Опис](https://github.com/scholokov/qax-portal-2/wiki/Home-%5Bpage%5D) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=408%3A22&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Home-%5Bpage%5D)
-| Курси | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1412%3A425&t=vM7CeMgCgBRXh6qB-0)| [Link](https://github.com/scholokov/qax-portal-2/wiki/Courses-page)
+| Home | [Опис](https://github.com/scholokov/qax-portal-2/wiki/Home-%5Bpage%5D) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=408%3A22&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.1.-Home-%5Bpage%5D)
+| Курси | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1412%3A425&t=vM7CeMgCgBRXh6qB-0)| [Link](https://github.com/scholokov/qax-portal-2/wiki/1.2.-Courses-page)
 | About US | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2090%3A286&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/About-us-page)
 | Our Trainers | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1617%3A70&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Our-Trainers)
 | Privacy Policy | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2090%3A1244&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Privacy-policy)
