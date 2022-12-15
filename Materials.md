@@ -19,5 +19,5 @@
 |     |   | [REST, SOAP, API (Додатковий матеріал)](https://www.qax-camp.com.ua/courses/api/)
 |     |   | [Тестування API. Postman & Swagger. Від теорії до практики](https://www.qax-camp.com.ua/courses/api-testing/)
 |     |   | [Кращі практики по проектуванню RESTfull API](https://www.qax-camp.com.ua/courses/restfull-api/)
-| Підготовка до співбесіди | 2-3 | [Привабливе CV та успішна співбесіда](https://www.qax-camp.com.ua/courses/cv_and_interview/)
-|                          | 2-3 | [Додаткові матеріали](https://www.qax-camp.com.ua/courses/recruiter-addon/)
+| Підготовка до співбесіди | 1 | [Привабливе CV та успішна співбесіда](https://www.qax-camp.com.ua/courses/cv_and_interview/)
+|                          |   | [Додаткові матеріали](https://www.qax-camp.com.ua/courses/recruiter-addon/)
