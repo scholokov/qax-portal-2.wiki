@@ -15,9 +15,8 @@
 | Web технології | 2-3 | [Web технології](https://www.qax-camp.com.ua/courses/web-%d1%82%d0%b5%d1%85%d0%bd%d0%be%d0%bb%d0%be%d0%b3%d1%96%d1%97/)
 | Бази даних | 2 | [Основи SQL](https://www.qax-camp.com.ua/courses/basics-of-sql/)
 | Бази даних. Додатковий матеріал | 2 | [Базы данных, SQL](https://www.qax-camp.com.ua/courses/sql/)
-| API | 2-3 | Практичні інструменти
-|     |   | [REST, SOAP, API (Додатковий матеріал)](https://www.qax-camp.com.ua/courses/api/)
-|     |   | [Тестування API. Postman & Swagger. Від теорії до практики](https://www.qax-camp.com.ua/courses/api-testing/)
+| API | 2-3 | [Тестування API. Postman & Swagger. Від теорії до практики](https://www.qax-camp.com.ua/courses/api-testing/)
 |     |   | [Кращі практики по проектуванню RESTfull API](https://www.qax-camp.com.ua/courses/restfull-api/)
+|     |   | [REST, SOAP, API (Додатковий матеріал)](https://www.qax-camp.com.ua/courses/api/)
 | Підготовка до співбесіди | 1 | [Привабливе CV та успішна співбесіда](https://www.qax-camp.com.ua/courses/cv_and_interview/)
 |                          |   | [Додаткові матеріали](https://www.qax-camp.com.ua/courses/recruiter-addon/)
