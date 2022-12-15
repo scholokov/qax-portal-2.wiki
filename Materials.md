@@ -1,5 +1,4 @@
-Контент сторінки Матеріали для QA
-https://www.qax-camp.com.ua/qa-program/
+[Контент сторінки Матеріали для QA](https://www.qax-camp.com.ua/qa-program/)
 
 | Назва блоку | Рівень складності | Курси |
 | --- | --- | --- |
