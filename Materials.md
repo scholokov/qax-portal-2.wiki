@@ -7,3 +7,8 @@
 | Інструменти QA | 1 | Практичні інструменти
 |                | 1 | [Програми для QA](https://www.qax-camp.com.ua/courses/qa-basic-programs/)
 |                | 1 | [Log Files](https://www.qax-camp.com.ua/courses/log-files/)
+| Процеси | 1 | [Processes](https://www.qax-camp.com.ua/courses/processes/)
+|         | 1 | [Рекомендована література](https://www.qax-camp.com.ua/courses/books-processes/)
+| Поглиблена теорія тестування | 1-2 | [Теория тестирования](https://www.qax-camp.com.ua/courses/testing-theory/)
+| Різні домени тестування | 1 | [Особенности тестирования на различных платформах](https://www.qax-camp.com.ua/courses/platform-testing/)
+|                         | 1 | [UI](https://www.qax-camp.com.ua/courses/ui/)
