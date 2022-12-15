@@ -16,7 +16,7 @@
 | Авторизація | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2129%3A748&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | 404 | [Опис](https://github.com/scholokov/qax-portal-2/wiki/%22404%22-page) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2452%3A542&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Скидання паролю | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2120%3A431&t=vM7CeMgCgBRXh6qB-0) | [Link]
-| Матеріали | [Опис] | [Дизайн] | [Link]
+| Матеріали | [Опис](https://github.com/scholokov/qax-portal-2/wiki/Materials) | [Дизайн] | [Link]
 | Проекти | [Опис] | [Дизайн] | [Link]
 | Урок | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A1035&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Топік | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A12775&t=vM7CeMgCgBRXh6qB-0) | [Link]
