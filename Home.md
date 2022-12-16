@@ -19,7 +19,7 @@
 | Матеріали | [Опис](https://github.com/scholokov/qax-portal-2/wiki/Materials) | [Дизайн] | [Link]
 | Проекти | [Опис] | [Дизайн] | [Link]
 | Курс | [Опис](https://github.com/scholokov/qax-portal-2/wiki/%D0%9A%D1%83%D1%80%D1%81) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A1035&t=NCmuiCQAFkDHKaNc-0) | [Link]
-| Урок | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A1035&t=vM7CeMgCgBRXh6qB-0) | [Link]
+| Урок | [Опис](https://github.com/scholokov/qax-portal-2/wiki/%D0%A3%D1%80%D0%BE%D0%BA) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A1035&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Топік | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A12775&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Тест | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=931%3A91&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/Tests)
 | Ессе | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1212%3A66&t=vM7CeMgCgBRXh6qB-0) | [Link]
