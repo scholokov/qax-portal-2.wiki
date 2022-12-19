@@ -1,4 +1,4 @@
-[Контент сторінки Матеріали для QA](https://www.qax-camp.com.ua/qa-program/)
+## [Контент сторінки Матеріали для QA](https://www.qax-camp.com.ua/qa-program/)
 
 | Назва блоку | Рівень складності | Курси |
 | --- | --- | --- |
@@ -22,3 +22,7 @@
 |     |   | [REST, SOAP, API (Додатковий матеріал)](https://www.qax-camp.com.ua/courses/api/)
 | Підготовка до співбесіди | 1 | [Привабливе CV та успішна співбесіда](https://www.qax-camp.com.ua/courses/cv_and_interview/)
 |                          |   | [Додаткові матеріали](https://www.qax-camp.com.ua/courses/recruiter-addon/)
+
+## Картка курса
+| Назва елементу | Значення
+| ---            | ---
