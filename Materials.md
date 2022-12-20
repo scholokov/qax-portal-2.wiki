@@ -1,5 +1,14 @@
 ## [Контент сторінки Матеріали для QA](https://www.qax-camp.com.ua/qa-program/)
 
+QA
+Production:
+
+https://www.qax-camp.com.ua/qa-program/
+
+Test:
+
+https://www.qax-camp.com.ua/qa-program-test/
+
 | Назва блоку | Рівень складності | Курси |
 | --- | --- | --- |
 | Теорія тестування. Базовий рівень | 0 | Q2. Базовий курс QA
