@@ -1,4 +1,4 @@
-Воркфлоу, за яким ми працюємо [Опис](https://github.com/scholokov/qax-portal-2/wiki/WorkFlow)
+Воркфлоу, за яким ми працюємо [Опис](https://github.com/scholokov/qax-portal-2/wiki/6.0.-WorkFlow)
 
 Загальна структура сайту [Опис](https://github.com/scholokov/qax-portal-2/wiki/Structure)
 
