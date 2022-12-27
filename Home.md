@@ -26,7 +26,7 @@
 | Main menu | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.1.3.-Main-menu)
 | Header | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.1.1.-Header)
 | Footer | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.1.4.-Footer)
-| Form (Записатися на курс) | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/Form](https://github.com/scholokov/qax-portal-2/wiki/1.5.-Form)| 
+| Form (Записатися на курс) | [Опис] | [Дизайн]() | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.5.-Form) 
 | Логін/Логаут Іконка у головному меню | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Live Chat | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1979%3A247&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.6.-Chat)
 
