@@ -12,7 +12,7 @@
 | Our Trainers | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.4.-Our-Trainers) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1617%3A70&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Privacy Policy | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.5.1.-Privacy-policy) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2090%3A1244&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Договір Оферти | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.1.4.1.-%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D1%96%D1%80-%D0%BE%D1%84%D0%B5%D1%80%D1%82%D0%B8) | [Дизайн] | [Link]
-| Реєстрація | [Опис](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2178%3A511&t=vM7CeMgCgBRXh6qB-0) | [Link](https://github.com/scholokov/qax-portal-2/wiki/1.8.-Regitration) | [Дизайн]
+| Реєстрація | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.8.-Regitration) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2178%3A511&t=vM7CeMgCgBRXh6qB-0) | [Link]| 
 | Авторизація | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2129%3A748&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | 404 | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.9.-%22404%22-page) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2452%3A542&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Скидання паролю | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2120%3A431&t=vM7CeMgCgBRXh6qB-0) | [Link]
