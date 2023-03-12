@@ -18,8 +18,8 @@
 | Скидання паролю | [Опис] | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2120%3A431&t=vM7CeMgCgBRXh6qB-0) | [Link](https://www.qax-camp.com.ua/password-reset/)
 | Матеріали | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.7.-Materials) | [Дизайн] | [Link]
 | Quality Assurance Engineer (QA) | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.0.1.--Quality-Assurance-Engineer-(QA)) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1412-425&t=aMHHu7dR1nDQ1FkB-0) | [Link](https://www.qax-camp.com.ua/qa-courses-2/)
-| Project Manager (PM) | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.2.-Courses-page#pm-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0) | [Дизайн] | [Link](https://www.qax-camp.com.ua/pm-courses/)
-| Business Analyst (BA) | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.2.-Courses-page#ba-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0) | [Дизайн] | [Link](https://www.qax-camp.com.ua/ba-courses/)
+| Project Manager (PM) | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.2.-Courses-page#pm-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0) | [Дизайн] | [Link](https://www.qax-camp.com.ua/pm-courses-2/)
+| Business Analyst (BA) | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.2.-Courses-page#ba-%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0) | [Дизайн] | [Link](https://www.qax-camp.com.ua/ba-courses-2/)
 | Курс | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.2.1.-%D0%9A%D1%83%D1%80%D1%81) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A1035&t=NCmuiCQAFkDHKaNc-0) | [Link]
 | Урок | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.7.1.-%D0%A3%D1%80%D0%BE%D0%BA) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A1035&t=vM7CeMgCgBRXh6qB-0) | [Link]
 | Топік | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.7.2.-%D0%A2%D0%BE%D0%BF%D1%96%D0%BA) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390%3A12775&t=vM7CeMgCgBRXh6qB-0) | [Link]
