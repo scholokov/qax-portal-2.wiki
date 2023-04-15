@@ -11,3 +11,6 @@
 ![QAX](https://user-images.githubusercontent.com/72439798/232253716-35f42198-ed77-47a7-ac06-f0ea3ddb2a99.PNG)
 
 `Далі юзер може обрати та натиснути на один з наших діючих проєктів [в окркмих випадках проєкт може бути на паузі] `
+
+![QAX](https://user-images.githubusercontent.com/72439798/232253850-dc9058bf-6a82-43d6-8b34-cdcecc0c5b3d.PNG)
+
