@@ -84,7 +84,7 @@
 
 ![QAX1](https://user-images.githubusercontent.com/72439798/232254747-fa321bf3-3362-4702-9a91-9a5993419118.PNG)
 
-У кінці сторінки юзер бачить футер та чат зв'язок: 
+`У кінці сторінки юзер бачить футер та чат зв'язок: `
 
 ![QAX2](https://user-images.githubusercontent.com/72439798/232254775-a3b09d14-ebb9-4d7b-a276-72ee56bdfd0b.PNG)
   
