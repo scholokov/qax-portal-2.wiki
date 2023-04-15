@@ -8,6 +8,7 @@
 | ---    | ---   | ---  | ---    | ---     |
 | Основні сторінки | Home | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.1.-Home-%5Bpage%5D) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=408%3A22&t=vM7CeMgCgBRXh6qB-0) | [Link](https://www.qax-camp.com.ua/)
 || Напрямки | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.2.-Courses-page) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1412%3A425&t=vM7CeMgCgBRXh6qB-0)| [Link](https://www.qax-camp.com.ua/current_cources/)
+|| Практика | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.0.4.-Practice) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1412%3A425&t=vM7CeMgCgBRXh6qB-0)| [Link](https://www.qax-camp.com.ua/practice/)
 || Курси у записі | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.7.-Materials) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=390-1035&t=Mi7HSxg83xR5xVN9-0) | [Link](https://www.qax-camp.com.ua/programs/)
 || Наші Тренери | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.4.-Our-Trainers) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1617%3A70&t=vM7CeMgCgBRXh6qB-0) | [Link](https://www.qax-camp.com.ua/trainers/)
 || Про Нас | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.3.-About-us-page) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=2090%3A286&t=vM7CeMgCgBRXh6qB-0) | [Link](https://www.qax-camp.com.ua/about-us/)
