@@ -27,6 +27,8 @@
 || Тест | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.7.3.-Tests) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=931%3A91&t=vM7CeMgCgBRXh6qB-0) | [Link]
 || Ессе | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.1.3.-Main-menu) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1212%3A66&t=vM7CeMgCgBRXh6qB-0) | [Link]
 |Модулі | Main menu | [Опис] | [Дизайн]() | [Link]
+|| Івент | [Опис](https://github.com/scholokov/qax-portal-2/wiki/7.0-Івент) | [Дизайн](https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Portal-design?node-id=1212%3A66&t=vM7CeMgCgBRXh6qB-0) | [Link]
+|Модулі | Main menu | [Опис] | [Дизайн]() | [Link]
 || Header | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.1.1.-Header) | [Дизайн]() | [Link]
 || Footer | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.1.4.-Footer) | [Дизайн]() | [Link]
 || Form (Записатися на курс) | [Опис](https://github.com/scholokov/qax-portal-2/wiki/1.5.-Form) | [Дизайн]() | [Link]
