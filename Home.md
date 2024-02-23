@@ -1,3 +1,5 @@
+[Нові вимоги](https://qaxm.atlassian.net/wiki/spaces/PM/pages/2228439)
+
 Воркфлоу, за яким ми працюємо [Опис](https://github.com/scholokov/qax-portal-2/wiki/6.0.-WorkFlow)
 
 Загальна структура сайту [Опис](https://github.com/scholokov/qax-portal-2/wiki/3.0.-Structure)
